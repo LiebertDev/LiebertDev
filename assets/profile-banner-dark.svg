@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title description">
+  <title id="title">LiebertDev</title>
+  <desc id="description">Windows tools and binary analysis</desc>
+  <defs>
+    <linearGradient id="surface">
+      <stop offset=".38" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#261119"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ed7a86" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="308" rx="20"/></clipPath>
+    <linearGradient id="grid-fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".65" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade">
+      <rect x="680" width="520" height="310" fill="url(#grid-fade)"/>
+    </mask>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="310" fill="url(#surface)"/>
+    <rect x="680" width="520" height="310" fill="url(#grid)" mask="url(#fade)"/>
+    <g transform="translate(836 57)">
+      <rect width="304" height="196" rx="12" fill="#0d1117" fill-opacity=".72" stroke="#ed7a86" stroke-opacity=".33"/>
+      <path d="M0 46H304" stroke="#ed7a86" stroke-opacity=".25"/>
+      <circle cx="21" cy="23" r="4" fill="#ff6577"/>
+      <g font-family="Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve">
+        <text x="37" y="29" fill="#f694a0">DOS HEADER</text>
+        <text x="19" y="84" fill="#b8c3cf">0000</text>
+        <text x="86" y="84" fill="#f694a0">4D 5A</text>
+        <text x="153" y="84" fill="#b8c3cf">90 00 03 00</text>
+        <text x="19" y="118" fill="#b8c3cf">0008    04 00 00 00 FF FF</text>
+        <text x="19" y="152" fill="#b8c3cf">0010    B8 00 00 00 00 00</text>
+      </g>
+      <path d="M19 174H285" stroke="#ed7a86" stroke-opacity=".25"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="308" rx="20" fill="none" stroke="#30363d" stroke-width="2"/>
+  <rect x="58" y="83" width="52" height="5" rx="2.5" fill="#ff6577"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="54" y="174" fill="#f0f3f6" font-size="87" font-weight="700" letter-spacing="-2">LiebertDev</text>
+    <text x="59" y="226" fill="#b8c3cf" font-size="34">Windows tools &amp; binary analysis</text>
+  </g>
+</svg>
