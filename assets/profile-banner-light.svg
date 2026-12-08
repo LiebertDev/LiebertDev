@@ -1,45 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-labelledby="title desc">
   <title id="title">LiebertDev</title>
-  <desc id="description">Windows tools and binary analysis</desc>
+  <desc id="desc">Windows development and reverse engineering</desc>
   <defs>
-    <linearGradient id="surface">
-      <stop offset=".38" stop-color="#faf7f8"/>
-      <stop offset="1" stop-color="#f4e4e8"/>
+    <linearGradient id="background" x2="100%" y2="65%" gradientUnits="objectBoundingBox">
+      <stop offset=".32" stop-color="#f9eff2"/>
+      <stop offset="1" stop-color="#f7d9e3"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#a4324d" stroke-opacity=".14"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" fill="none" stroke="#c17088" stroke-opacity=".3"/>
     </pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="1198" height="308" rx="20"/></clipPath>
-    <linearGradient id="grid-fade">
-      <stop stop-color="white" stop-opacity="0"/>
-      <stop offset=".65" stop-color="white"/>
-    </linearGradient>
-    <mask id="fade">
-      <rect x="680" width="520" height="310" fill="url(#grid-fade)"/>
-    </mask>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="346" rx="22"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="310" fill="url(#surface)"/>
-    <rect x="680" width="520" height="310" fill="url(#grid)" mask="url(#fade)"/>
-    <g transform="translate(836 57)">
-      <rect width="304" height="196" rx="12" fill="#faf7f8" fill-opacity=".72" stroke="#a4324d" stroke-opacity=".33"/>
-      <path d="M0 46H304" stroke="#a4324d" stroke-opacity=".25"/>
-      <circle cx="21" cy="23" r="4" fill="#b42b48"/>
-      <g font-family="Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve">
-        <text x="37" y="29" fill="#9d2945">DOS HEADER</text>
-        <text x="19" y="84" fill="#525762">0000</text>
-        <text x="86" y="84" fill="#9d2945">4D 5A</text>
-        <text x="153" y="84" fill="#525762">90 00 03 00</text>
-        <text x="19" y="118" fill="#525762">0008    04 00 00 00 FF FF</text>
-        <text x="19" y="152" fill="#525762">0010    B8 00 00 00 00 00</text>
-      </g>
-      <path d="M19 174H285" stroke="#a4324d" stroke-opacity=".25"/>
+    <rect width="1200" height="348" fill="url(#background)"/>
+    <path d="M930 0H1200V348H730Z" fill="url(#grid)"/>
+    <path d="M914 0L712 348M1054 0L852 348M1194 0L992 348" stroke="#c17088" opacity=".38"/>
+    <path d="M1190 0L988 348" stroke="#b42349" stroke-opacity=".4" stroke-width="10"/>
+    <path d="M0 322H443L475 290H689" fill="none" stroke="#c17088"/>
+    <path d="M0 322H166" stroke="#b42349" stroke-width="3"/>
+    <path d="M722 80l9 -9h394v209h-403Z" fill="#f9eff2" opacity=".66" stroke="#c17088"/>
+    <rect x="702" y="52" width="392" height="206" rx="12" fill="#fdf2f5" stroke="#c17088"/>
+    <path d="M702 100H1094M758 100V258M924 119V240" stroke="#c17088" opacity=".67"/>
+    <g fill="#b42349">
+      <circle cx="725" cy="76" r="4"/>
+      <path d="M720 125h19v3h-19zm0 18h11v3h-11zm0 18h15v3h-15zm0 18h11v3h-11zm0 18h19v3h-19zm0 18h13v3h-13z" opacity=".6"/>
     </g>
+    <g font-family="Consolas, 'Liberation Mono', monospace">
+      <text x="742" y="83" fill="#654254" font-size="17" letter-spacing="1">PE SECTION MAP</text>
+      <g font-size="18" fill="#654254">
+        <text x="780" y="142">.text</text>
+        <text x="780" y="181">.rdata</text>
+        <text x="780" y="220">.data</text>
+      </g>
+    </g>
+    <path d="M942 126h124v19H942zm0 39h124v19H942zm0 39h124v19H942z" fill="#c17088" opacity=".33"/>
+    <path d="M942 126h107v19H942zm0 39h76v19h-76zm0 39h42v19h-42z" fill="#b42349"/>
+    <path d="M731 278h41M1110 264v-35" stroke="#b42349" stroke-width="2"/>
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <text x="58" y="160" fill="#291720" font-size="98" font-weight="700" letter-spacing="-3">LiebertDev</text>
+      <text x="64" y="217" fill="#654254" font-size="37">Windows development</text>
+      <text x="64" y="261" fill="#654254" font-size="37">Reverse engineering</text>
+    </g>
+    <rect x="65" y="61" width="48" height="5" rx="2" fill="#b42349"/>
   </g>
-  <rect x="1" y="1" width="1198" height="308" rx="20" fill="none" stroke="#d8cbd0" stroke-width="2"/>
-  <rect x="58" y="83" width="52" height="5" rx="2.5" fill="#b42b48"/>
-  <g font-family="'Segoe UI', Arial, sans-serif">
-    <text x="54" y="174" fill="#20232b" font-size="87" font-weight="700" letter-spacing="-2">LiebertDev</text>
-    <text x="59" y="226" fill="#525762" font-size="34">Windows tools &amp; binary analysis</text>
-  </g>
+  <rect x="1" y="1" width="1198" height="346" rx="22" fill="none" stroke="#d5a9b8" stroke-width="2"/>
 </svg>

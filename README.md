@@ -1,31 +1,40 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg">
-  <img src="assets/profile-banner-dark.svg" width="100%" alt="LiebertDev · Windows tools and binary analysis">
+  <img src="assets/profile-banner-dark.svg" width="100%" alt="LiebertDev · Windows development and reverse engineering">
 </picture>
 
-I build Windows utilities and take apart binaries to understand how they work. I like getting from a vague symptom to something I can reproduce.
+<p align="center">
+  <a href="#lidpi">LiDPI</a> &nbsp;·&nbsp;
+  <a href="#technical-interests">Technical interests</a> &nbsp;·&nbsp;
+  <a href="https://github.com/LiebertDev?tab=repositories">Repositories</a>
+</p>
 
-## Selected work
+I build Windows desktop tools and study what executables do under the hood. I like tracing which code path ran, what changed on the machine, and what got restored when the app exited.
+
+## LiDPI
 
 <table>
   <tr>
-    <td>
-      <strong><a href="https://github.com/LiebertDev/LiDPI">LiDPI</a></strong><br>
-      <sub>C# · .NET · WPF</sub>
-      <p>A Windows networking utility with system-wide and browser-only modes.</p>
-      <p>The desktop work includes reconnecting after network changes or sleep, restoring settings on exit, and generating diagnostics with personal details removed.</p>
-      <a href="https://github.com/LiebertDev/LiDPI">Source</a> · <a href="https://github.com/LiebertDev/LiDPI/releases">Releases</a>
+    <td valign="top">
+      <h3>Windows network utility</h3>
+      <p>A C# and WPF desktop app with system-wide and browser-only modes.</p>
+      <ul>
+        <li>Reconnects after network changes or waking from sleep.</li>
+        <li>Restores system settings on exit.</li>
+        <li>Exports diagnostics with personal details removed.</li>
+      </ul>
+      <p><strong><a href="https://github.com/LiebertDev/LiDPI">View source</a></strong> &nbsp;·&nbsp; <a href="https://github.com/LiebertDev/LiDPI/releases">Releases</a></p>
     </td>
-    <td width="180" align="center">
-      <a href="https://github.com/LiebertDev/LiDPI#ekran-görüntüleri"><img src="https://raw.githubusercontent.com/LiebertDev/LiDPI/main/docs/screenshots/running.png" width="160" alt="LiDPI running in its dark Windows interface"></a>
+    <td width="220" align="center">
+      <a href="https://github.com/LiebertDev/LiDPI/raw/refs/heads/main/docs/screenshots/running.png"><img src="https://raw.githubusercontent.com/LiebertDev/LiDPI/main/docs/screenshots/running.png" width="190" alt="LiDPI running in its dark Windows interface"></a>
     </td>
   </tr>
 </table>
 
-## What I work with
+## Technical interests
 
-- **Windows internals** · PE files, imports, and how programs interact with the OS.
-- **Binary analysis** · Ghidra and IDA for following cross-references and tracing behavior back to code.
-- **Tooling** · C# for desktop utilities and Python for scripting.
-
-[All public repositories →](https://github.com/LiebertDev?tab=repositories)
+| Area | What I look at |
+| --- | --- |
+| **Windows development** | Desktop app lifecycle, background processes, networking, and diagnostics in C# / .NET. |
+| **Binary analysis** | PE layout, imports, strings, and cross-references in Ghidra and IDA. |
+| **Automation** | Small Python scripts for repeatable checks and collecting results. |
