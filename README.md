@@ -4,7 +4,6 @@
 </picture>
 
 <p align="center">
-  <a href="#lidpi">LiDPI</a> &nbsp;·&nbsp;
   <a href="#technical-interests">Technical interests</a> &nbsp;·&nbsp;
   <a href="https://github.com/LiebertDev?tab=repositories">Repositories</a>
 </p>
@@ -17,5 +16,5 @@ I build Windows desktop tools and study what executables do under the hood. I li
 | Area | What I look at |
 | --- | --- |
 | **Windows development** | Desktop app lifecycle, background processes, networking, and diagnostics in C# / .NET. |
-| **Binary analysis** | PE layout, imports, strings, and cross-references in Ghidra and IDA. |
+| **Binary analysis** | PE layout, imports, strings, and cross-references in Ghidra, dnSpy and IDA. |
 | **Automation** | Small Python scripts for repeatable checks and collecting results. |
